@@ -25,6 +25,6 @@
 #define BATTERY_LEVEL_ARRAY_LENGTH 5
 #define INITIAL_BATTERY_LEVEL_MEASUREMENT_COUNT 10
 #define BATTERY_MEASUREMENT_FREQUENCY 10
-#define DEEP_SLEEP_TIMEOUT 2 // minutes with no wheel pulses AND no app connected
+#define DEEP_SLEEP_TIMEOUT 10 // minutes with no wheel pulses AND no app connected
 
 // NOLINTEND(cppcoreguidelines-macro-usage,cppcoreguidelines-macro-to-enum)
